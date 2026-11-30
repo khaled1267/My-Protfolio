@@ -43,19 +43,45 @@ futurePlans:
   },
   {
     id: 3,
-    title: "KinKeeper",
-    description: "A high-end branding agency website featuring complex animations and a futuristic user experience.",
-    category: "KinKeeper",
-    stack: "React, Next.js, HTML, Tailwind CSS, Framer Motion",
-    tags: ["React", "Next.js", "Html", "Css"],
-    image: "https://6a62565f2c9be6b62f96223b.imgix.net/sandbox/Screenshot%202026-07-24%20000220.png",
-    liveLink: "https://my-kinkeeper-project-nextjs.vercel.app/",
-    githubLink: "https://github.com/khaled1267/A7-KinKeeper-next-js-project",
-    challenges:
-  "Maintaining performance while using GSAP and Framer Motion together, and ensuring smooth scroll-triggered animations, was quite challenging.",
+    title: "Advanced-Digital-Banking-Management-System",
+    description: "A simulated Digital Banking Management System designed to simplify banking operations through a centralized platform. It enables customers to manage accounts, transfer funds, submit deposit and withdrawal requests, and apply for loans, while providing administrators and bank staff with tools for customer management, transaction monitoring, and secure banking operations.",
+    category: "Advanced-Digital-Banking-Management-System",
+    stack: "Next.js, React.js, TypeScript,",
 
-futurePlans:
-  "Future plans include adding more interactive 3D models and implementing customizable dark/light mode options."
+tags: [
+  "Next.js",
+  "React.js",
+  "TypeScript",
+  "Tailwind CSS",
+  "MongoDB",
+  "Mongoose",
+  "Redux Toolkit",
+  "RTK Query",
+  "JWT",
+  "Argon2id",
+  "Zod",
+  "Recharts",
+  "PDFKit",
+  "Cloudinary"
+],
+    image: "https://i.ibb.co.com/JjndRFMr/Screenshot-2026-11-30-154922.png",
+    liveLink: "https://advanced-digital-banking-management.vercel.app/",
+    githubLink: "https://github.com/khaled1267/Advanced-Digital-Banking-Management-System",
+   futurePlans: [
+  "Implement secure password recovery and two-factor authentication",
+  "Add real-time notifications for banking activities",
+  "Extend transaction reversal support for deposits, withdrawals, and loans",
+  "Introduce automated suspicious transaction detection",
+  "Expand automated testing and improve deployment reliability"
+],
+
+challenges: [
+  "Implementing secure role-based access control for Admin, Staff, and Customers",
+  "Maintaining atomic and consistent financial transactions using MongoDB",
+  "Preventing duplicate transactions and handling concurrent requests",
+  "Implementing secure authentication, session revocation, and rate limiting",
+  "Managing account ownership, transaction validation, and financial data integrity"
+],
   },
 ];
 

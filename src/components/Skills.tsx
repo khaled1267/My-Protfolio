@@ -10,7 +10,11 @@ import {
   Terminal,
   Flame, // Firebase এর জন্য
   Zap,    // Next.js এর জন্য
-  Server
+  Server,
+  Workflow,
+  GitBranch,
+  Send,
+  Triangle,
 } from "lucide-react";
 
 const skills = [
@@ -87,6 +91,41 @@ const skills = [
     color: "text-sky-400",
     glowColor: "group-hover:shadow-sky-400/40"
   },
+  {
+  name: "MySQL",
+  icon: Database,
+  desc: "Managing relational databases, writing SQL queries, and efficiently storing, retrieving, and organizing structured data.",
+  color: "text-blue-400",
+  glowColor: "group-hover:shadow-blue-400/40"
+},
+{
+  name: "Redux Toolkit",
+  icon:Workflow,
+  desc: "Managing application state efficiently with Redux Toolkit and RTK Query.",
+  color: "text-purple-400",
+  glowColor: "group-hover:shadow-purple-400/40"
+},
+{
+  name: "Git & GitHub",
+  icon: GitBranch,
+  desc: "Managing source code, tracking changes, and collaborating through Git and GitHub.",
+  color: "text-orange-400",
+  glowColor: "group-hover:shadow-orange-400/40"
+},
+{
+  name: "Postman",
+  icon: Send,
+  desc: "Testing REST APIs, validating responses, and debugging backend endpoints.",
+  color: "text-orange-400",
+  glowColor: "group-hover:shadow-orange-400/40"
+},
+{
+  name: "Vercel",
+  icon: Triangle,
+  desc: "Deploying and hosting modern web applications with automated builds, seamless CI/CD, and production-ready workflows.",
+  color: "text-white",
+  glowColor: "group-hover:shadow-white/40"
+},
 ];
 
 export default function Skills() {

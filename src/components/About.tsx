@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Download } from "lucide-react"; // আইকন ব্যবহারের জন্য
+import { Eye } from "lucide-react";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -54,8 +54,8 @@ export default function About() {
           {/* Stats Section */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 pt-6">
             {[
-              { label: "Experience", value: "5 months" },
-              { label: "Projects", value: "20+" },
+              { label: "Experience", value: "11 months" },
+              { label: "Projects", value: "40+" },
               { label: "Clients", value: "0" },
               { label: "Coffee", value: "∞" },
             ].map((stat, i) => (
@@ -66,17 +66,16 @@ export default function About() {
             ))}
           </div>
 
-          {/* Resume Download Button */}
+          {/* Resume Button */}
           <div className="pt-8">
             <a
               href="/my-resume.pdf"
-              download="Khaled_Mahmud_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-3 px-8 py-4 rounded-full font-bold text-white transition-all duration-300 shadow-lg hover:shadow-blue-500/20 hover:scale-105 bg-gradient-to-r from-[#3b82f6] via-[#a855f7] to-[#ef4444]"
             >
-              Download Resume
-              <Download className="w-5 h-5 transition-transform group-hover:translate-y-1" />
+              View Resume
+              <Eye className="w-5 h-5 transition-transform group-hover:scale-110" />
             </a>
           </div>
  

@@ -12,8 +12,8 @@ const Qualification = () => {
       position: "left",
     },
     {
-      title: "Diploma",
-      institute: "Barguna politacnic Inistitute",
+      title: "Diploma in computer science & technology",
+      institute: "Barguna polytachnic Inistitute",
       year: "2024 - 2027",
       position: "right",
     },
