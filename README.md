@@ -1,36 +1,129 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Khaled Mahmud | Full Stack Developer Portfolio
+
+<p align="center">
+  <a href="https://my-protfolio-three-coral.vercel.app/">
+    <img src="https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
+  </a>
+</p>
+
+<p align="center">
+  A modern, responsive, and professional developer portfolio showcasing my skills, projects, and experience as a Full Stack Developer.
+</p>
+
+---
+
+## About Me
+
+Hi, I'm **Khaled Mahmud**, a passionate Full Stack Developer from Bangladesh.
+
+I enjoy building modern, responsive, and user-friendly web applications. I focus on writing clean, maintainable code and developing scalable web solutions using modern technologies.
+
+I'm continuously learning and improving my skills to grow as a professional software developer.
+
+## Portfolio Website
+
+🌐 **Live Website:** https://my-protfolio-three-coral.vercel.app/
+
+## Technologies & Skills
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- TypeScript
+- React.js
+- Next.js
+- Tailwind CSS
+
+### Backend
+- Node.js
+- Express.js
+- REST APIs
+
+### Database
+- MongoDB
+- Mongoose
+- MySQL
+
+### Tools & Platforms
+- Git & GitHub
+- VS Code
+- Postman
+- Vercel
+
+## Portfolio Features
+
+- Modern and professional UI design
+- Responsive layout for desktop, tablet, and mobile
+- About Me section
+- Technical skills showcase
+- Featured projects section
+- Resume viewing option
+- Contact information
+- Social media and GitHub links
+
+## Featured Projects
+
+Here are some of my development projects:
+
+- **Banking Management System** – A full-stack digital banking application.
+- **MovieHub** – A movie discovery application with AI-powered recommendations.
+- **Online Lawyer Hiring Platform** – A platform connecting clients with legal professionals.
+- **AI Gadget Platform** – An AI-powered gadget discovery and recommendation platform.
 
 ## Getting Started
 
-First, run the development server:
+To run this project locally:
+
+**1. Clone the repository**
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd your-portfolio
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**5. Open in your browser**
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Deployment
 
-## Learn More
+This portfolio is deployed using **Vercel**.
 
-To learn more about Next.js, take a look at the following resources:
+Every production deployment can be managed through the connected GitHub repository.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contact
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+I'm open to opportunities, collaborations, and professional connections.
 
-## Deploy on Vercel
+- **Portfolio:** https://my-protfolio-three-coral.vercel.app/
+- **GitHub:** https://github.com/khaled1267
+- **LinkedIn:** Add your LinkedIn profile URL here
+- **Email:** Add your professional email here
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+<p align="center">
+  Thanks for visiting my portfolio!
+  <br />
+  <b>Built with passion by Khaled Mahmud ❤️</b>
+</p>
